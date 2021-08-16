@@ -1,5 +1,5 @@
 # Project Tittle -- Mouse and Cat
-This is README file of our project , let's see it 
+This is Wiki file of our project , let's see it 
 
 ## Overview
 ### Mouse should be escape from cat and reach to bridge before 20 move or you will die , cat try to attack the mouse and eat it 
